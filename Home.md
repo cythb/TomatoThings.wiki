@@ -1,4 +1,4 @@
-Welcome to the TomatoThings wiki!
+该软件是TODO＋番茄工作法的软件。主要是因为我没找到满足我要求的TODO软件。所以准备自己利用业余时间写一个自己用用。计划是开发多平台的Mac osx/iOS/Android。
 
 第一阶段
 
